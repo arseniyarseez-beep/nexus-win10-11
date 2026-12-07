@@ -25,9 +25,8 @@ jobs:
           --health-timeout 5s
           --health-retries 5
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Clone repository (SHA-256 compatible)
+        run: git clone --depth 1 --branch main https://x-access-token:${{ secrets.GITHUB_TOKEN }}@https://github.com{{ github.repository }}.git .
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -49,9 +48,8 @@ jobs:
     needs: backend-tests
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Clone repository (SHA-256 compatible)
+        run: git clone --depth 1 --branch main https://x-access-token:${{ secrets.GITHUB_TOKEN }}@https://github.com{{ github.repository }}.git .
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: x86_64-pc-windows-msvc
