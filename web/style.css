@@ -12,3 +12,10 @@
 .auth-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}.secondary{background:#17171f;border:1px solid #292936;border-radius:7px;padding:9px;font-size:11px}.auth-card{margin-bottom:5px}
 
 .diagnostics span{display:block;margin-top:6px}.diagnostics strong{color:#c9baff;font-weight:600}.diagnostics .diag-note{font-size:8px;line-height:1.45;color:#626270;margin-top:10px}
+
+[hidden]{display:none!important}
+
+.settings-card{margin-top:14px}.room-card select{width:100%;background:#050507;border:1px solid #24242e;border-radius:7px;padding:8px 9px;outline:none;font-size:11px}.room-card select:focus{border-color:#6946c5}
+.rail-btn.active{background:#21183b;color:#c7b5ff;outline:1px solid #5b3ac0}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #8055ff;outline-offset:1px}
+.secondary:disabled,.connect:disabled{opacity:.5;cursor:not-allowed}
